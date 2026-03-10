@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">Domashka1</string>
+    <string name="app_name">Intents</string>
+    <string name="edit_text">Edit text</string>
 </resources>
