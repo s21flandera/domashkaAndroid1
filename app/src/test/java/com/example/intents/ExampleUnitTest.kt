@@ -1,4 +1,4 @@
-package com.example.domashka1
+package com.example.intents
 
 import org.junit.Test
 

@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Domashka1"
+rootProject.name = "Intents"
 include(":app")
